@@ -686,6 +686,46 @@ Author: iOSAuto
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
 Architecture: iphoneos-arm
+Version: 1.16.1
+Installed-Size: 2080
+Icon: https://nam150105.github.io/repo/assets/icon.png
+Depiction: https://nam150105.github.io/repo/depictions/com.iosauto.tweak.html
+SileoDepiction: https://nam150105.github.io/repo/depictions/com.iosauto.tweak.json
+Homepage: https://nam150105.github.io/repo/
+Filename: ./debs/com.iosauto.tweak_1.16.1_iphoneos-arm.deb
+Size: 315898
+MD5sum: 2184d5c3a59de336940dd3f3212ef14e
+SHA1: 4bb6d2bb8556338e794f86de0f35a6c8e0a23d62
+SHA256: 274ca1a8604a6281ddcccaad7b20b2ee4363fa023fb7e92847c5f693551fc5d0
+
+Package: com.iosauto.tweak
+Name: iOSAuto
+Description: Điều khiển iPhone bằng script Lua + Web IDE/Remote qua trình duyệt (USB hoặc IP:port). Miễn phí, không giới hạn thời gian.
+Maintainer: iOSAuto
+Author: iOSAuto
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 1.16.1
+Installed-Size: 2080
+Icon: https://nam150105.github.io/repo/assets/icon.png
+Depiction: https://nam150105.github.io/repo/depictions/com.iosauto.tweak.html
+SileoDepiction: https://nam150105.github.io/repo/depictions/com.iosauto.tweak.json
+Homepage: https://nam150105.github.io/repo/
+Filename: ./debs/com.iosauto.tweak_1.16.1_iphoneos-arm64.deb
+Size: 316762
+MD5sum: 85a1171c5dc4d81bb98a019249af4e69
+SHA1: d3bea1e96c818b14ae914413c65ba7f5cd4c520d
+SHA256: f7b0d4865e3749498121b3f0b01cdb7003627e048caf2aac2384e6be87b46229
+
+Package: com.iosauto.tweak
+Name: iOSAuto
+Description: Điều khiển iPhone bằng script Lua + Web IDE/Remote qua trình duyệt (USB hoặc IP:port). Miễn phí, không giới hạn thời gian.
+Maintainer: iOSAuto
+Author: iOSAuto
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Architecture: iphoneos-arm
 Version: 1.2.0
 Installed-Size: 1160
 Icon: https://nam150105.github.io/repo/assets/icon.png
