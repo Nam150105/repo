@@ -1418,3 +1418,43 @@ MD5sum: 7d074af1764b25935a86cbdb9f1551b6
 SHA1: aca319714eb627ad7cc414a81950f0a5b45d5cf1
 SHA256: cb01def37a74d3019dbdc7cdce9c2801b7b92303b451b2aa44169129bae4b540
 
+Package: com.iosauto.tweak
+Name: iOSAuto
+Description: Điều khiển iPhone bằng script Lua + Web IDE/Remote qua trình duyệt (USB hoặc IP:port). Miễn phí, không giới hạn thời gian.
+Maintainer: iOSAuto
+Author: iOSAuto
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Architecture: iphoneos-arm
+Version: 1.5.9
+Installed-Size: 1804
+Icon: https://nam150105.github.io/repo/assets/icon.png
+Depiction: https://nam150105.github.io/repo/depictions/com.iosauto.tweak.html
+SileoDepiction: https://nam150105.github.io/repo/depictions/com.iosauto.tweak.json
+Homepage: https://nam150105.github.io/repo/
+Filename: ./debs/com.iosauto.tweak_1.5.9_iphoneos-arm.deb
+Size: 287812
+MD5sum: 4e2ecab2f180dc2e7a8e94fb46cfd923
+SHA1: 7451d6040693ecc3e295cff6f062b056ef6ff93a
+SHA256: 7385c2e20ac58bd52e9e8787a23e17736fad8572007fd9d907f13b695bc2a60a
+
+Package: com.iosauto.tweak
+Name: iOSAuto
+Description: Điều khiển iPhone bằng script Lua + Web IDE/Remote qua trình duyệt (USB hoặc IP:port). Miễn phí, không giới hạn thời gian.
+Maintainer: iOSAuto
+Author: iOSAuto
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 1.5.9
+Installed-Size: 1804
+Icon: https://nam150105.github.io/repo/assets/icon.png
+Depiction: https://nam150105.github.io/repo/depictions/com.iosauto.tweak.html
+SileoDepiction: https://nam150105.github.io/repo/depictions/com.iosauto.tweak.json
+Homepage: https://nam150105.github.io/repo/
+Filename: ./debs/com.iosauto.tweak_1.5.9_iphoneos-arm64.deb
+Size: 287854
+MD5sum: 5f8cad5fb670c070227f666033889202
+SHA1: 7db99c2f8584b73cb06037ff396ed117584899f0
+SHA256: 07cd446d887718bed134ab21cbd8ace59c1ca5e422df090b4b1d99c593eb5fcc
+
