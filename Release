@@ -7,14 +7,14 @@ Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Tweak tự động hoá iPhone bằng Lua + Web IDE. Miễn phí.
 MD5Sum:
- 567a3147b1a4e394862af1c0df64da4a 85990 Packages
- e420e8c81a1fd96f120ae79b0e1e4d4f 10837 Packages.gz
- a040bb6226d0651e861afaff4e812d1c 9124 Packages.xz
- a3b4dd8fdd7e18631c3a47addeef839c 9538 Packages.bz2
- c0aa9bdd50caf0276bbbfd70531823fd 9101 Packages.zst
+ b5bb90d1ee68c1ce14a520fdefe7e017 87730 Packages
+ edff3f2bbfb7aaec3fdfa1f4e3c5a1e0 11051 Packages.gz
+ 50f403724f6355a35833d73291ff2f89 9296 Packages.xz
+ 64bb177c30f91531ca12df99b6aa0756 9777 Packages.bz2
+ a5cfe58a92d7a8b342f74ba59516b53a 9282 Packages.zst
 SHA256:
- a854f058d649fc41a7dfc667f41f20634ff2a210b503197947a885cee1498291 85990 Packages
- ffe39e6ee39ce25ff1911d886831a5ef47ea4ebea34b48296b850bfb71200b27 10837 Packages.gz
- 8c433e9059d2c0ca1b586ecf2e6b6f69e525158ffb4ba6fed7751486356fd94d 9124 Packages.xz
- b8ccd2ff576ca0434341e6fe8501f5d1f59691909cc85c0ff2871bf28ba90ef3 9538 Packages.bz2
- 4d1f055e0ee45ed85ac1874cc965c4320c180c07b0944b084cc567a0bb737eba 9101 Packages.zst
+ 6b2ee92d3789bf25587b7ed6f9a172ab861fd3fd8d5fc39c398fd022fccb6197 87730 Packages
+ 9314fa0e0e31b79ed366004f886aa6bfe727d10ee156b59936cdf9e3222bce55 11051 Packages.gz
+ 1d105d0cc2af26105b7c4ef59badd7aa1faa050bd1190a10c91571a5a425f354 9296 Packages.xz
+ fe213a2a5a43f5c177d9f9d39ee5a309c1e49bbd8335b13799029ab1e34660bb 9777 Packages.bz2
+ 73b36fe8478858abe91b5c159f355042f42ff2988ce677d07e65ab80bd8430aa 9282 Packages.zst
